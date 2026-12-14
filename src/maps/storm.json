@@ -1,0 +1,17 @@
+{
+  "model": "qwen2.5:3b",
+  "created_at": "2026-12-14T12:39:53.1561902Z",
+  "request": {
+    "model": "qwen2.5:3b",
+    "system": "Write a valid OpenUI Lang program for Windowlight. No Markdown, comments, code fences or added explanations. One assignment per line. Harbor(title, sky, items) owns the game. Beacon(light) emits a beam, Mirror(id,x,y,angle) makes an interactive movable mirror and Tower() is the receiving lighthouse. The sky is \"storm\", the beam is one of \"gold\", \"ice\", \"rose\". The first line must be root = Harbor(\"your two word place name\", \"storm\", [beam, a, b, c, tower]). The second line must be beam = Beacon(\"gold\") with the appropriate color. Then write 3 mirrors named a, b, c in order. Use consecutive numeric id from 1, any integer x from 260 to 870 in increasing order with gaps of 190 or more, y from 160 to 500 and angle from 0 to 179. Example of one mirror: a = Mirror(1, 330, 232, 10). End with tower = Tower().\nMatch the reference format below, keep all variable names. Replace NAME with a creative title in Title Case. Choose the light to suit the setting and vary coordinates by at most 12.\nroot = Harbor(\"NAME\", \"storm\", [beam, a, b, c, tower])\nbeam = Beacon(\"gold\")\na = Mirror(1, 267, 245, 16)\nb = Mirror(2, 508, 499, 157)\nc = Mirror(3, 839, 221, 24)\ntower = Tower()",
+    "prompt": "Name a rugged headland in two words. A storm is coming in. Give the player three mirrors in a high, low, high zigzag. Begin at angles 16, 157 and 24.\nComplete this exact blueprint with a title and suitable details.\nroot = Harbor(\"NAME\", \"storm\", [beam, a, b, c, tower])\nbeam = Beacon(\"gold\")\na = Mirror(1, 267, 245, 16)\nb = Mirror(2, 508, 499, 157)\nc = Mirror(3, 839, 221, 24)\ntower = Tower()",
+    "stream": false,
+    "options": {
+      "temperature": 0.12,
+      "num_predict": 235,
+      "seed": 828,
+      "num_ctx": 2048
+    }
+  },
+  "response": "root = Harbor(\"RuggedHeadland\", \"storm\", [beam, a, b, c, tower])\nbeam = Beacon(\"gold\")\na = Mirror(1, 267, 245, 16)\nb = Mirror(2, 508, 499, 157)\nc = Mirror(3, 839, 221, 24)\ntower = Tower()"
+}

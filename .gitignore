@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.log
+.env*
+*.local
+test-results/
+playwright-report/
+.DS_Store
+.hallmark/
+tests/inspect.mjs
+tests/preview.mjs
+generated/
