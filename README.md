@@ -1,6 +1,6 @@
 # Windowlight
 
-**[Play Windowlight](https://othmanadi.github.io/windowlight/)**
+**[Play Windowlight](https://othmanadi.github.io/windowlight/)** · [Watch the 58-second demonstration](https://youtu.be/8k87FrG866M)
 
 You can steer a beam of light by moving a browser window. Get it from the little lamp on the pier to the lighthouse across the water.
 
